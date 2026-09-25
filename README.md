@@ -1,14 +1,17 @@
-## Hi there 👋
+# Hi, I'm Tanushree Soni 👋
 
-**tanushreesoni025/tanushreesoni025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 **Assistant Professor | IT Trainer | Full-Stack Developer**
 
-Here are some ideas to get you started:
+* 🔭 Currently working on **MERN & React projects**
+* 🌱 Learning **Advanced React, Node.js & MongoDB**
+* 🎓 Teaching **Java, JavaScript & Web Development**
+* 🏫 Building **Education & Management Systems**
+* 💬 Ask me about **React, JavaScript, MERN & Git/GitHub**
+* 👯 Interested in **EdTech & Full-Stack Projects**
+* 🚀 Passionate about **Teaching, Coding & Building Real-World Solutions**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### 🛠️ Tech Stack
+
+`Java` `JavaScript` `React` `Node.js` `Express` `MongoDB` `Tailwind CSS` `Git` `GitHub`
+
+> **Learn • Build • Teach • Grow 🚀**
